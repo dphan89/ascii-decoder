@@ -12,3 +12,6 @@ Scanning the webpage’s HTML and filtering out only the useful elements — the
 Rebuilding and printing the ASCII artwork based on those coordinates.
 
 Fetching the webpage from a provided URL and running it through the decoding logic automatically.
+
+
+!\[Decoded ASCII Screenshot](assets/screenshots/decoded\_ascii\_screenshot.png)
