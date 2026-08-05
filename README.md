@@ -13,3 +13,5 @@ Scanning the webpage’s HTML and filtering out only the useful elements — the
 Rebuilding and printing the ASCII artwork based on those coordinates.
 
 Fetching the webpage from a provided URL and running it through the decoding logic automatically.
+
+<img width="1676" height="348" alt="decoded_ascii_screenshot" src="https://github.com/user-attachments/assets/da48867f-26cc-4904-82a7-4a85320aad32" />
