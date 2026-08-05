@@ -1,5 +1,6 @@
 # ascii-decoder
-My code is a solution for the Data Annotations programming check.  
+
+My code is a solution for the Data Annotations programming check.
 
 Its purpose is to decode ASCII artwork hidden inside a webpage by extracting coordinate‑based character data and reconstructing the final image.
 
@@ -12,6 +13,3 @@ Scanning the webpage’s HTML and filtering out only the useful elements — the
 Rebuilding and printing the ASCII artwork based on those coordinates.
 
 Fetching the webpage from a provided URL and running it through the decoding logic automatically.
-
-
-!\[Decoded ASCII Screenshot](assets/screenshots/decoded\_ascii\_screenshot.png)
